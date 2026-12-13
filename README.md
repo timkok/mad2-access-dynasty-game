@@ -1,0 +1,1 @@
+This is a fictional strategy game built as a personal side project to compare AI coding tools. All scenarios, products and numbers are invented or based only on public information. It does not represent the views or data of any employer.
